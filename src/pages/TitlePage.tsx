@@ -33,6 +33,7 @@ export const TitlePage = () => {
       <GuaranteeSection />
       <OfferSection title={title} />
       <TitleFaqSection />
+      {title.marketingDisclaimer ? <section className="px-5 pb-12 lg:px-8"><p className="mx-auto max-w-7xl border-t border-border pt-5 text-xs leading-6 text-muted-foreground">{title.marketingDisclaimer}</p></section> : null}
     </>
   );
 };
