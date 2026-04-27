@@ -21,7 +21,7 @@ export const sendReceiptEmail = async ({ to, items, total, currency, siteUrl }: 
   await sendEmail({
     to,
     subject: "Your Sann Codex download links",
-    html: `<div style="font-family:Inter,Arial,sans-serif;color:#1A1A1A;line-height:1.6"><h1>Your Sann Codex files are ready.</h1><p>Total paid: ${formattedTotal}</p><ul>${links}</ul><p>Links resolve through Sann Codex and expire after 24 hours. Each issued storage URL is valid for 5 minutes.</p><p>30-day money-back guarantee. Email support within 30 days if the title does not deliver value.</p><p><a href="${escapeHtml(siteUrl)}/download" style="color:#D4A843">Re-issue download links</a></p></div>`,
+    html: `<div style="font-family:Inter,Arial,sans-serif;color:#1A1A1A;line-height:1.6"><h1>Your Sann Codex files are ready.</h1><p>Total paid: ${formattedTotal}</p><ul>${links}</ul><p>Links resolve through Sann Codex and expire after 24 hours. Each issued storage URL is valid for 5 minutes.</p><p>30-day satisfaction guarantee. Reply to this email with your Stripe receipt number to request a refund. Refunds process within 5 business days. One refund per customer. Download access is revoked upon refund.</p><p><a href="${escapeHtml(siteUrl)}/download" style="color:#D4A843">Re-issue download links</a></p></div>`,
   });
 };
 
