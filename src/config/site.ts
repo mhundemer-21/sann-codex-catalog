@@ -138,7 +138,7 @@ export const siteConfig = {
       storageKey: "fulfillment/stop-getting-burned/Stop_Getting_Burned_Bundle.zip",
       coverImagePath: "/covers/stop-getting-burned.png",
       squareCoverImagePath: "/covers/stop-getting-burned-square.png",
-      marketingDisclaimer: "Educational material only. Results are not guaranteed. Vendor savings, avoided markups, dispute outcomes, contractor performance, and inspection results depend on your property, market, documents, vendors, execution, and applicable law."
+      marketingDisclaimer: "Earnings and results disclaimer: The $2,400 figure referenced in our marketing reflects a benchmark commonly cited in commercial facility maintenance industry research. It is not a guarantee of savings. The three invoice teardowns shown on the sales page reflect real outcomes from audits conducted by the author. Your results depend on your vendor pool, the invoices you audit, and how consistently you apply the methods."
     },
     {
       slug: "wrench-ledger-cleaning",
