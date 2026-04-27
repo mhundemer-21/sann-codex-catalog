@@ -45,15 +45,13 @@ export const siteConfig = {
   authorBioShort: "Founder of Patriot FM and TradeWorx ITM. Operator-author across residential service categories. Writes only what he has run.",
   refundPolicyDays: 30,
   refundPolicy: {
-    headline: "30-day satisfaction guarantee.",
+    headline: "30-Day Satisfaction Guarantee",
     sections: [
-      { title: "Refund window", body: "Email support@sanncodex.com within 30 days of purchase and describe what fell short." },
-      { title: "Refund decision", body: "If the material does not meet your expectations, we will issue a full refund to the original payment method." },
-      { title: "Customer limit", body: "One refund is available per customer." },
-      { title: "Download access", body: "Download access is revoked when a refund is issued." }
-    ],
-    earningsDisclaimer: "Earnings, savings, revenue, margin, and operational outcomes are not guaranteed. Stop Getting Burned is educational material based on operator experience. Results depend on your market, vendors, pricing, execution, assets, and risk tolerance."
+      { heading: "30-Day Satisfaction Guarantee", body: "If the material does not meet your expectations, email within 30 days describing what fell short. We will issue a full refund. One refund per customer. Download access is revoked upon refund." },
+      { heading: "How to Request a Refund", body: "Email support@sanncodex.com from the address you used at checkout and include your Stripe receipt number. Refunds process within 5 business days to the original payment method." }
+    ]
   },
+  earningsDisclaimer: "Earnings, savings, revenue, margin, and operational outcomes are not guaranteed. Stop Getting Burned is educational material based on operator experience. Results depend on your market, vendors, pricing, execution, assets, and risk tolerance.",
 
   brandAssets: {
     lockupSvg: "/brand/sann_codex_lockup.svg",
