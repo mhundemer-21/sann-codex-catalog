@@ -306,7 +306,7 @@ export const siteConfig = {
       title: "The Fire Life Safety Playbook",
       subtitle: "How to run a residential fire life safety inspection and service operation.",
       shortPitch: "Coming soon. Volume 5 of Wrench & Ledger.",
-      longDescription: "Volume 5 of Wrench & Ledger. The complete dispatch playbook for a residential fire life safety operation: extinguisher inspection, smoke and CO detector service, sprinkler inspection, and code-driven recurring contracts. Currently in production. Bundle buyers receive Volume 5 at no additional cost when it ships.",
+      longDescription: "Volume 5 of Wrench & Ledger. The complete dispatch playbook for a residential fire life safety operation: extinguisher inspection, smoke and CO detector service, sprinkler inspection, and code-driven recurring contracts. Currently in production. Sold separately when released. Not included in the 4-Volume Bundle.",
       targetBuyer: "Operators who want a high-margin, code-driven, recurring inspection category with low equipment overhead. Also: licensed fire technicians whose income is capped at routes they personally run.",
       outcomes: ["Coming soon."],
       contents: [
