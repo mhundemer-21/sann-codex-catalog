@@ -16,7 +16,7 @@ export type Title = {
   storageKey: string | null;
   coverImagePath: string;
   squareCoverImagePath: string;
-  marketingDisclaimer?: string;
+  marketingDisclaimer?: string | null;
 };
 
 export type Series = {
