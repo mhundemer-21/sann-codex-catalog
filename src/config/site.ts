@@ -74,7 +74,7 @@ export const siteConfig = {
       bundle: {
         slug: "wrench-and-ledger-bundle",
         title: "Wrench & Ledger - 4-Volume Bundle",
-        description: "All four currently available volumes (Cleaning, Drains, Handyman, Landscaping). Buy the bundle, run any of the four categories, switch between them as your market dictates. Fire Life Safety (Vol. 5) is added to your library at no additional cost when it ships.",
+        description: "All four currently available volumes (Cleaning, Drains, Handyman, Landscaping) at a bundled price. Each volume is also sold individually. Future volumes, including Volume 5 (Fire Life Safety), are sold separately and are not included in this bundle.",
         includedTitleSlugs: ["wrench-ledger-cleaning", "wrench-ledger-drains", "wrench-ledger-handyman", "wrench-ledger-landscaping"],
         priceUsd: null, // SET BEFORE LAUNCH
         stripePriceIdEnvKey: "VITE_STRIPE_PRICE_ID_WL_BUNDLE"
@@ -328,7 +328,7 @@ export const siteConfig = {
     { question: "Are these subscriptions?", answer: "No. Every title is a one-time purchase. You own the PDF and the templates. No upsells, no mastermind funnels, no monthly fees." },
     { question: "What format are the deliverables?", answer: "Each purchase is a single ZIP. Inside: the playbook PDF, every template (DOCX or XLSX), and a quick-start sheet." },
     { question: "Can I use the templates in my real business?", answer: "Yes. The templates are commercial-use licensed for the buyer and the buyer's operating entity. They are not transferable, resellable, or redistributable." },
-    { question: "Do I get future volumes if I buy the bundle?", answer: "The Wrench & Ledger 4-Volume Bundle includes Volumes 1 through 4 today. Volume 5 (Fire Life Safety) is added to your library at no additional cost when it ships. After Volume 5, future volumes are sold separately." },
+    { question: "Do I get future volumes if I buy the bundle?", answer: "No. The Wrench & Ledger 4-Volume Bundle includes Volumes 1 through 4: Cleaning, Drains, Handyman, and Landscaping. Future volumes, including Volume 5 (Fire Life Safety), are sold separately." },
     { question: "What is the refund policy?", answer: "30-day money-back guarantee on every title. If a title does not deliver value, email support within 30 days for a full refund." },
     { question: "How do I get the file after purchase?", answer: "The Stripe receipt email contains a download link. The link goes through Sann Codex and resolves to a signed URL valid for 24 hours. The download page also lets you re-issue the link by entering the email used at checkout." },
     { question: "Who is behind these books?", answer: "Mike Hundemer. Operator, founder of Patriot FM and TradeWorx ITM. Every title in the catalog is written by a working operator." }
