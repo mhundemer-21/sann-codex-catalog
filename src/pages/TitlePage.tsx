@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { siteConfig } from "@/config/site";
 import { getAbsoluteUrl, getTitleSeo } from "@/config/seo";
 import { SeoHead } from "@/components/seo/SeoHead";
@@ -33,6 +33,7 @@ export const TitlePage = () => {
       <GuaranteeSection />
       <OfferSection title={title} />
       <TitleFaqSection />
+      {title.marketingDisclaimer ? <section className="px-5 pb-12 lg:px-8"><div className="mx-auto max-w-7xl border-t border-border pt-5 text-xs leading-6 text-muted-foreground"><p>{title.marketingDisclaimer}</p><Link className="mt-3 inline-block text-primary underline-offset-4 hover:underline" to="/refund?utm_source=sgb">Refund policy</Link></div></section> : null}
     </>
   );
 };

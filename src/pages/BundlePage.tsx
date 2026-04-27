@@ -9,6 +9,8 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { formatPrice, getBundleBySlug, getBundleTitles, getSeriesBySlug } from "@/lib/catalog";
 import { NotFoundPage } from "./NotFoundPage";
 
+const bundleRefundLine = `30-day satisfaction guarantee. Email ${siteConfig.supportEmail} within ${siteConfig.refundPolicyDays} days for a full refund.`;
+
 export const BundlePage = () => {
   const { bundleSlug } = useParams();
   const bundle = getBundleBySlug(bundleSlug);
@@ -31,7 +33,7 @@ export const BundlePage = () => {
         </div>
       </section>
       <section className="px-5 py-16 lg:px-8"><div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2 xl:grid-cols-4">{titles.map((title) => <TitleCard key={title.slug} title={title} />)}</div></section>
-      <section className="px-5 py-16 lg:px-8"><div className="mx-auto max-w-7xl rounded-lg border border-primary/40 bg-accent p-8 shadow-codex"><h2 className="font-heading text-5xl text-accent-foreground">Buy once. Run it forever.</h2><p className="mt-4 text-muted-foreground">Every Sann Codex title is a one-time purchase. 30-day money-back guarantee.</p><div className="mt-8"><CheckoutButton sku={{ type: "bundle", slug: bundle.slug }}>Buy bundle</CheckoutButton></div></div></section>
+      <section className="px-5 py-16 lg:px-8"><div className="mx-auto max-w-7xl rounded-lg border border-primary/40 bg-accent p-8 shadow-codex"><h2 className="font-heading text-5xl text-accent-foreground">Buy once. Run it forever.</h2><p className="mt-4 text-muted-foreground">Every Sann Codex title is a one-time purchase. {bundleRefundLine}</p><div className="mt-8"><CheckoutButton sku={{ type: "bundle", slug: bundle.slug }}>Buy bundle</CheckoutButton></div></div></section>
       <FaqSection />
     </>
   );

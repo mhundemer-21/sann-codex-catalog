@@ -16,6 +16,7 @@ export type Title = {
   storageKey: string | null;
   coverImagePath: string;
   squareCoverImagePath: string;
+  marketingDisclaimer?: string;
 };
 
 export type Series = {
@@ -43,6 +44,16 @@ export const siteConfig = {
   authorName: "Mike Hundemer",
   authorBioShort: "Founder of Patriot FM and TradeWorx ITM. Operator-author across residential service categories. Writes only what he has run.",
   refundPolicyDays: 30,
+  refundPolicy: {
+    headline: "30-day satisfaction guarantee.",
+    sections: [
+      { title: "Refund window", body: "Email support@sanncodex.com within 30 days of purchase and describe what fell short." },
+      { title: "Refund decision", body: "If the material does not meet your expectations, we will issue a full refund to the original payment method." },
+      { title: "Customer limit", body: "One refund is available per customer." },
+      { title: "Download access", body: "Download access is revoked when a refund is issued." }
+    ],
+    earningsDisclaimer: "Earnings, savings, revenue, margin, and operational outcomes are not guaranteed. Stop Getting Burned is educational material based on operator experience. Results depend on your market, vendors, pricing, execution, assets, and risk tolerance."
+  },
 
   brandAssets: {
     lockupSvg: "/brand/sann_codex_lockup.svg",
@@ -128,7 +139,8 @@ export const siteConfig = {
       stripePriceIdEnvKey: "VITE_STRIPE_PRICE_ID_STOP_GETTING_BURNED",
       storageKey: "fulfillment/stop-getting-burned/Stop_Getting_Burned_Bundle.zip",
       coverImagePath: "/covers/stop-getting-burned.png",
-      squareCoverImagePath: "/covers/stop-getting-burned-square.png"
+      squareCoverImagePath: "/covers/stop-getting-burned-square.png",
+      marketingDisclaimer: "Educational material only. Results are not guaranteed. Vendor savings, avoided markups, dispute outcomes, contractor performance, and inspection results depend on your property, market, documents, vendors, execution, and applicable law."
     },
     {
       slug: "wrench-ledger-cleaning",
