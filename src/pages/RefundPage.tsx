@@ -27,14 +27,14 @@ export const RefundPage = () => {
           <h1 className="mt-4 font-heading text-6xl text-card-foreground">{siteConfig.refundPolicy.headline}</h1>
           <div className="mt-10 space-y-8">
             {siteConfig.refundPolicy.sections.map((section) => (
-              <section key={section.title}>
-                <h2 className="font-heading text-3xl text-card-foreground">{section.title}</h2>
+              <section key={section.heading}>
+                <h2 className="font-heading text-3xl text-card-foreground">{section.heading}</h2>
                 <p className="mt-3 leading-7 text-muted-foreground">{section.body}</p>
               </section>
             ))}
           </div>
           <p className="mt-10 text-muted-foreground">Questions go to <a className="text-primary underline-offset-4 hover:underline" href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.</p>
-          {showEarningsDisclaimer ? <p className="mt-10 border-t border-border pt-5 text-xs leading-6 text-muted-foreground">{siteConfig.refundPolicy.earningsDisclaimer}</p> : null}
+          {showEarningsDisclaimer ? <p className="mt-10 border-t border-border pt-5 text-xs leading-6 text-muted-foreground">{siteConfig.earningsDisclaimer}</p> : null}
           <p className="mt-6 text-xs text-muted-foreground"><Link className="text-primary underline-offset-4 hover:underline" to="/titles/stop-getting-burned?utm_source=sgb">Stop Getting Burned</Link></p>
         </article>
       </main>
