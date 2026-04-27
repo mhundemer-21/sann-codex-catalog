@@ -10,7 +10,7 @@ const orderResponseSchema = z.union([
 export type OrderBySessionResult = z.infer<typeof orderResponseSchema>;
 
 export const useOrderBySession = (sessionId: string | null) =>
-  useQuery({
+  useQuery<OrderBySessionResult>({
     queryKey: ["order-by-session", sessionId],
     enabled: Boolean(sessionId),
     refetchInterval: (query) => (query.state.data && "pending" in query.state.data ? 2000 : false),
