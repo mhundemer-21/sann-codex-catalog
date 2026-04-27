@@ -5,11 +5,16 @@ import { SeoHead } from "@/components/seo/SeoHead";
 import { useOrderBySession } from "@/hooks/useOrderBySession";
 import { siteConfig } from "@/config/site";
 
+type PaidOrder = { orderId: string; items: { titleSlug: string; title: string; downloadToken: string }[] };
+
+const isPaidOrder = (value: unknown): value is PaidOrder =>
+  Boolean(value && typeof value === "object" && "items" in value && Array.isArray((value as { items?: unknown }).items));
+
 export const CheckoutSuccessPage = () => {
   const [params] = useSearchParams();
   const sessionId = params.get("session_id");
   const order = useOrderBySession(sessionId);
-  const paidOrder = order.data && !("pending" in order.data) ? order.data : null;
+  const paidOrder = isPaidOrder(order.data) ? order.data : null;
   return (
     <>
       <SeoHead config={{ title: `Checkout complete | ${siteConfig.brandName}`, description: "Access your Sann Codex download links.", canonicalPath: "/checkout/success" }} />
